@@ -360,6 +360,6 @@ async function utama() {
 
 utama().catch((err) => {
   console.error(`\n[GAGAL] ${err?.message ?? err}`);
-  console.error('Pastikan server sudah berjalan di http://localhost:3000 (npm run start:dev).');
+  console.error(`Pastikan server sudah berjalan di ${BASE} (npm run start:dev).`);
   process.exit(1);
 });
